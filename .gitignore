@@ -1,0 +1,9 @@
+node_modules/
+.yarn/
+*.json.example
+.env
+.env.local
+.pnp.cjs
+.pnp.loader.mjs
+.DS_Store
+compass-e11f7-firebase-adminsdk-kip7o-52f2fc197b.json

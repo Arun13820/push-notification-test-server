@@ -1,0 +1,70 @@
+{
+	"info": {
+		"_postman_id": "f260e555-1851-47f9-9f22-979d19c17d9a",
+		"name": "Test FCM",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31202272"
+	},
+	"item": [
+		{
+			"name": "Normal Notification",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"data\": {},\n    \"notification\": {},\n    \"android\": {\n        \"data\": {\n            \"NotificationType\": \"3\",\n            \"title\": \"Anouncement One\",\n            \"SubmissionID\": \"0\"\n        },\n        \"notification\": {\n            \"title\": \"Breaking News\",\n            \"body\": \"New news story available.\",\n            \"notificationCount\": 1,\n            \"icon\": \"ic_notification\",\n            \"channelId\": \"other_notifications\"\n        },\n        \"priority\": \"high\"\n    },\n    \"webpush\": {},\n    \"apns\": {\n        \"payload\": {\n            \"aps\": {\n                \"badge\": 1,\n                \"alert\": {\n                    \"title\": \"Breaking News Arun 13\",\n                    \"body\": \"New news story available.\"\n                },\n                \"sound\": \"default\",\n                \"contentAvailable\": true\n            },\n            \"NotificationType\": \"3\",\n            \"title\": \"Silent Notification\",\n            \"SubmissionID\": \"0\"\n        }\n    },\n    \"fcmOptions\": {},\n    \"tokens\": [\n        \"ceUxgWrhV0hkmYC8ugg8PL:APA91bElwdtEdWFlwPRBpEc74CywapMz7ts4-bHGoDbZU0ZLnMI9YnFxNzJIpMde2S1bn9FFwHk5lr9Ib1YP3_rzI-cPmoT8zTuP06v2XIbeq0ebE3Z7PrC2bCp9S5kfx0ojok2BYzpS\"\n    ]\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:4040/send/to/multiple",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "4040",
+					"path": [
+						"send",
+						"to",
+						"multiple"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Silent Notification",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"data\": {},\n    \"notification\": {},\n    \"android\": {\n        \"data\": {\n            \"NotificationType\": \"401\",\n            \"title\": \"Silent Notification\"\n        },\n        \"priority\": \"high\"\n    },\n    \"webpush\": {},\n    \"apns\": {\n        \"payload\": {\n            \"aps\": {\n                \"contentAvailable\": true\n            },\n            \"NotificationType\": \"401\",\n            \"title\": \"Silent Notification\"\n        }\n    },\n    \"fcmOptions\": {},\n    \"tokens\": [\n        \"ceUxgWrhV0hkmYC8ugg8PL:APA91bElwdtEdWFlwPRBpEc74CywapMz7ts4-bHGoDbZU0ZLnMI9YnFxNzJIpMde2S1bn9FFwHk5lr9Ib1YP3_rzI-cPmoT8zTuP06v2XIbeq0ebE3Z7PrC2bCp9S5kfx0ojok2BYzpS\"\n    ]\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:4040/send/to/multiple",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "4040",
+					"path": [
+						"send",
+						"to",
+						"multiple"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
